@@ -2144,7 +2144,7 @@
         }
       ],
       "urls": {
-        "youtu": "https://youtu.be/VKvlbopLD2w"
+        "youtu": "https://youtu.be/VKvlbopLD2w?t=50"
       },
       "tags": [
         "simchat torah",
@@ -2275,15 +2275,9 @@
     {
       "title": "I am light",
       "authors": [
-        "India.Ari"
+        "India.Arie"
       ],
-      "sources": [
-        {
-          "book": "writing",
-          "chapter": "India Arie",
-          "verse": ""
-        }
-      ],
+      "sources": [],
       "urls": {
         "youtube": "https://www.youtube.com/watch?v=rX65BGPVL5c"
       },
@@ -2292,8 +2286,8 @@
         "slichot",
         "creation"
       ],
-      "lyrics": "<p>CHORUS:<br/>\nI am light, I am light<br/>\nI am light, I am light<br/>\nI am light, I am light<br/>\nI am light, I am light</p>\n<p>I am not the things my family did<br/>\nI am not the voices in my head<br/>\nI am not the pieces of the brokenness inside<br/>\nI am light, I am light</p>\n<p>CHORUS</p>\n<p>I'm not the mistakes that I have made<br/>\nOr any of the things that caused me pain<br/>\nI am not the pieces of the dream I left behind<br/>\nI am light, I am light</p>\n<p>CHORUS</p>\n<p>I am not the color of my eyes<br/>\nI am not the skin on the outside<br/>\nI am not my age<br/>\nI am not my race<br/>\nMy soul inside is all light, all light</p>\n<p>I am light, I am light<br/>\nI am light, I am light<br/>\nI am divinity defined<br/>\nI am the God on the inside<br/>\nI am a star, a piece of it all<br/>\nI am light</p>",
-      "notes": "",
+      "lyrics": "<p>(I am light, I am light)(3x)</p>\n<p>I am not the things my family did<br/>\nI am not the voices in my head<br/>\nI am not the pieces of the brokenness inside<br/>\nI am light, I am light</p>\n<p>(I am light, I am light)(3x)</p>\n<p>I'm not the mistakes that I have made<br/>\nOr any of the things that caused me pain<br/>\nI am not the pieces of the dream I left behind<br/>\nI am light, I am light</p>\n<p>(I am light, I am light)(3x)</p>\n<p>I am not the color of my eyes<br/>\nI am not the skin on the outside<br/>\nI am not my age, I am not my race, My soul inside<br/>\nIs all light, all light</p>\n<p>(I am light, I am light)(3x)</p>\n<p>I am divinity defined,<br/>\nI am made in the image of God<br/>\nI am a star, a piece of it all, I am light<br/>\nI am light</p>\n",
+      "notes": "Replaced 'I am the God on the inside' with 'I am made in the image of God'",
       "language": "english"
     },
     {
@@ -2510,7 +2504,7 @@
         "chanukah",
         "zipper"
       ],
-      "lyrics": "<p>Hanuka, Hanuka<br/>\nOcho diyas di felisita;<br/>\nLai, lai… </p>\n<p>Hanuka, Hanuka<br/>\nOcho diyas di kantar;<br/>\nLai, lai… </p>\n<p>Hanuka, Hanuka<br/>\nOcho diyas di bailyar;<br/>\nLai, lai… </p>\n<p>Hanuka, Hanuka<br/>\nOcho diyas di guzar;<br/>\nLai, lai… </p>\n<blockquote>\nHanuka, Hanuka<br/>\nEight days of happiness.<br/>\nEight days of singing.<br/>\nEight days of dancing.<br/>\nEight days of enjoying.</blockquote>",
+      "lyrics": "<p>(Hanuka, Hanuka, Ocho diyas di felisita)(2x)<br/>\n[niggun]</p>\n<p>(Hanuka, Hanuka, Ocho diyas di kantar)(2x)<br/>\n[niggun]</p>\n<p>(Hanuka, Hanuka, Ocho diyas di bailyar)(2x)<br/>\n[niggun]</p>\n<p>(Hanuka, Hanuka, Ocho diyas di guzar)(2x)<br/>\n[niggun]</p>\n<blockquote>\nHanuka, Hanuka<br/>\nEight days of happiness. Eight days of singing.<br/>\nEight days of dancing. Eight days of enjoying.</blockquote>",
       "notes": "",
       "language": "ladino"
     },
@@ -3036,7 +3030,7 @@
         "feminine god",
         "call and response"
       ],
-      "lyrics": "<p class=\"hebrew\">אוֹרָה הִיא</p>\n<p>(<i>orah hi</i>)(3x)</p>\n<p>CHORUS:</p>\n<p class=\"hebrew\">תִבְנֶה בֵיתָה בְּקָרוֹב<br/>\nבִּמְהֵרַה בְּיָמֵינוּ בְּקָרוֹב אֶלַה בְּנִי בֵיתֵךְ בְּקָרוֹב</p>\n<p>tivneh veitah b'karov<br/>\n(<i>bimheirah</i>)(2x) b'yameinu b'karov<br/>\nelah b’ni, elah b’ni b’ni veiteich b'karov</p>\n<p class=\"hebrew\">בִּינָה הִיא, גִילָה הִיא, דִמְעָה הִיא</p>\n<p>(<i>binah hi</i>) (<i>gilah hi</i>) (<i>dim'ah hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">הַדָר הִיא, וֶרֶד הִיא, זֶרֶם הִיא</p>\n<p>(<i>hadar hi</i>) (<i>vered hi</i>) (<i>zerem hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">חִידוּשׁ הִיא, טִבּוּר הִיא, יִחוּד הִיא</p>\n<p>(<i>chidush hi</i>) (<i>tibur hi</i>) (<i>yichud hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">כֶּסֶא הִיא, לֵידָה הִיא, מַעָיָן הִיא</p>\n<p>(<i>kese hi</i>) (<i>leidah hi</i>) (<i>ma'ayan hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">נְחַמָה הִיא, סְלִיחָה הִיא, עוֹצְמָה הִיא</p>\n<p>(<i>n'chamah hi</i>) (<i>s'lichah hi</i>) (<i>otzmah hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">פִּדְיוֹן הִיא, צֶדֶק הִיא, קוֹדֶשׁ הִיא</p>\n<p>(<i>pidyon hi</i>) (<i>tzedek hi</i>) (<i>kodesh hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">רַעַיָה הִיא, שׁוֹנָה הִיא, תָּמַה הִיא</p>\n<p>(<i>ra'ayah hi</i>) (<i>shonah hi</i>) (<i>tamah hi</i>)</p>\n<blockquote>She is light, she is light. May she build her house soon, soon, speedily and in our days. God, build your house soon, close to us in time and space.<br/>\nShe is wisdom, she is joy, she is tears.<br/>\nShe is splendor, she is a rose, she is a flowing stream.<br/>\nShe is renewal, she is the center, she is oneness.<br/>\nShe is the full moon, she is birth, she is the fountain-source.<br/>\nShe is comfort, she is forgiveness, she is strength.<br/>\nShe is redemption, she is righteousness, she is holiness.<br/>\nShe is a beloved companion, she is always changing, she is complete and perfect.</blockquote>",
+      "lyrics": "<p class=\"hebrew\">אוֹרָה הִיא</p>\n<p>(<i>orah hi</i>) (<i>orah hi</i>) (<i>orah hi</i>)</p>\n<p class=\"transliteration\">CHORUS:</p>\n<p class=\"hebrew\">תִבְנֶה בֵיתָה בְּקָרוֹב<br/>\nבִּמְהֵרַה בְּיָמֵינוּ בְּקָרוֹב אֶלַה בְּנִי בֵיתֵךְ בְּקָרוֹב</p>\n<p>tivneh veitah b'karov<br/>\n(<i>bimheirah</i>) (<i>bimheirah</i>) b'yameinu b'karov<br/>\nelah b’ni, elah b’ni b’ni veiteich b'karov</p>\n<p class=\"hebrew\">בִּינָה הִיא, גִילָה הִיא, דִמְעָה הִיא</p>\n<p>(<i>binah hi</i>) (<i>gilah hi</i>) (<i>dim'ah hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">הַדָר הִיא, וֶרֶד הִיא, זֶרֶם הִיא</p>\n<p>(<i>hadar hi</i>) (<i>vered hi</i>) (<i>zerem hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">חִידוּשׁ הִיא, טִבּוּר הִיא, יִחוּד הִיא</p>\n<p>(<i>chidush hi</i>) (<i>tibur hi</i>) (<i>yichud hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">כֶּסֶא הִיא, לֵידָה הִיא, מַעָיָן הִיא</p>\n<p>(<i>kese hi</i>) (<i>leidah hi</i>) (<i>ma'ayan hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">נְחַמָה הִיא, סְלִיחָה הִיא, עוֹצְמָה הִיא</p>\n<p>(<i>n'chamah hi</i>) (<i>s'lichah hi</i>) (<i>otzmah hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">פִּדְיוֹן הִיא, צֶדֶק הִיא, קוֹדֶשׁ הִיא</p>\n<p>(<i>pidyon hi</i>) (<i>tzedek hi</i>) (<i>kodesh hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">רַעַיָה הִיא, שׁוֹנָה הִיא, תָּמַה הִיא</p>\n<p>(<i>ra'ayah hi</i>) (<i>shonah hi</i>) (<i>tamah hi</i>)</p>\n<blockquote>She is light, she is light. May she build her house soon, soon, speedily and in our days. God, build your house soon, close to us in time and space.<br/>\nShe is wisdom, she is joy, she is tears.<br/>\nShe is splendor, she is a rose, she is a flowing stream.<br/>\nShe is renewal, she is the center, she is oneness.<br/>\nShe is the full moon, she is birth, she is the fountain-source.<br/>\nShe is comfort, she is forgiveness, she is strength.<br/>\nShe is redemption, she is righteousness, she is holiness.<br/>\nShe is a beloved companion, she is always changing, she is complete and perfect.</blockquote>",
       "notes": "",
       "language": "hebrew"
     },
