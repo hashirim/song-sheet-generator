@@ -261,9 +261,10 @@
       },
       "tags": [
         "creation",
-        "feminine god"
+        "feminine god",
+        "call and response"
       ],
-      "lyrics": "<p class=\"hebrew\">הַמֵּאִירָה לָאָֽרֶץ וְלַדָּרִים עָלֶיהָ בְּרַחֲמִים<br/>\nוּבְטּוּבָה מְחַדֶּשֶׁת בְּכָל יוֹם תָּמִיד<br/>\nוּבְטּוּבָה מְחַדֶּשֶׁת מַעֲשֶׂה בְּרֵאשִׁית</p>\n<p class=\"transliteration\">((hum ha-ha, a-ha-a, ha-a-ha-a)(3x) hum)(4x)<br/>\n(hamei'irah)(3x) la'aretz <br/>\nv'ladarim aleha b'rachamim<br/>\n(hamei'irah)(3x) la'aretz <br/>\n(v'ladarim aleha)(7x) b'rachamim<br/>\nuv'tuvah m'chadeshet b'chol yom tamid<br/>\nuv'tuvah m'chadeshet ma'aseh b'reishit</p>\n<blockquote>Each day you bring light to the world and its inhabitants.<br/>\nEach day you create the world all over again.<br/>\nEach day you demonstrate your goodness.</blockquote>",
+      "lyrics": "<p class=\"hebrew\">הַמֵּאִירָה לָאָֽרֶץ וְלַדָּרִים עָלֶיהָ בְּרַחֲמִים<br/>\nוּבְטּוּבָה מְחַדֶּשֶׁת בְּכָל יוֹם תָּמִיד<br/>\nוּבְטּוּבָה מְחַדֶּשֶׁת מַעֲשֶׂה בְּרֵאשִׁית</p>\n<p class=\"transliteration\">((hum ha-ha, a-ha-a, ha-a-ha-a)(3x) hum)(4x)<br/>\n(hamei'irah)(3x) la'aretz <br/>\nv'ladarim aleha b'rachamim<br/>\n(hamei'irah)(3x) la'aretz <br/>\n(<i>v'ladarim aleha</i>)(3x) v'ladarim aleha b'rachamim<br/>\nuv'tuvah m'chadeshet b'chol yom tamid<br/>\nuv'tuvah m'chadeshet ma'aseh b'reishit</p>\n<blockquote>Each day you bring light to the world and its inhabitants.<br/>\nEach day you create the world all over again.<br/>\nEach day you demonstrate your goodness.</blockquote>",
       "notes": "",
       "language": "hebrew"
     },
@@ -778,7 +779,7 @@
       "tags": [
         "havdalah"
       ],
-      "lyrics": "<p class=\"hebrew\">הִנֵּה אֵל יְשׁוּעָתִי אֶבְטַח וְלֹא אֶפְחָד<br/>\nכִּי עָזִּי וְזִמְרָת יָהּ יְיָ וַיְהִי לִי לִישׁוּעָה<br/>\nוּשְׁאַבְתֶּם מַֽיִם בְּשָׂשׂוֹן  מִמַּעַיְנֵי הַיְשׁוּעָה<br/>\nלַייָ הַיְשׁוּעָה עַל עַמְּךָ בִרְכָתֶֽךָ סֶּֽלָה<br/>\nיְיָ צְבָאוֹת עִמָּֽנוּ מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב, סֶֽלָה<br/>\nיְיָ צְבָאוֹת אַשְרֵי אָדָם בֹּטֵֽחַ בָּךְ<br/>\nיְיָ הוֹשִֽׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ<br/>\nלַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה<br/>\nוְשָׂשׂוֹן וִיקָר כֵּן תִּהְיֶה לָּֽנוּ<br/>\nכּוֹס יְשׁוּעוֹת אֶשָּׂא וּבְשֵׁם יְיָ אֶקְרָא</p>\n<p class=\"transliteration\">hinei el y'shu'ati evtach v'lo efchad<br/>\nki ozi v'zimrat yah adonai vay'hi li lishu'ah<br/>\nushavtem mayim b'sason mima'aynei hay'shu'ah<br/>\nla'adonai hay'shu'ah al am'cha virchatecha selah<br/>\nadonai tz'va'ot imanu misgav lanu elohei ya'akov selah<br/>\nadonai tz'va'ot ashrei adam bote'ach bach<br/>\nadonai hoshi'ah hamelech ya'aneinu v'yom kor'einu<br/>\nlay'hudim haytah orah v'simchah<br/>\nv'sason vikar kein tihyeh lanu<br/>\nkos y'shu'ot esa uv'shem adonai ekra</p>\n<blockquote>Behold, the God who gives me triumph.<br/>\nI am confident, unafraid; for Adonai is my strength and might, and has been my deliverance.<br/>\nJoyfully shall you draw water from the fountains of triumph; deliverance is Adonai's.<br/>\nYour blessing be upon Your people.<br/>\nAdonai Tz'vaot is with us; the God of Jacob is our haven.<br/>\nAdonai Tz'vaot, happy is the one who trusts in You.<br/>\nO Adonai, grant victory!<br/>\nMay the Sovereign answer us when we call.<br/>\nThe Jews enjoyed light and gladness, happiness and honor. So may it be for us.<br/>\nI raise the cup of deliverance and invoke the name of Adonai.</blockquote>",
+      "lyrics": "<p class=\"hebrew\">הִנֵּה אֵל יְשׁוּעָתִי אֶבְטַח וְלֹא אֶפְחָד<br/>\nכִּי עָזִּי וְזִמְרָת יָהּ יְיָ וַיְהִי לִי לִישׁוּעָה<br/>\nוּשְׁאַבְתֶּם מַֽיִם בְּשָׂשׂוֹן  מִמַּעַיְנֵי הַיְשׁוּעָה<br/>\nלַייָ הַיְשׁוּעָה עַל עַמְּךָ בִרְכָתֶֽךָ סֶּֽלָה<br/>\nיְיָ צְבָאוֹת עִמָּֽנוּ מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב, סֶֽלָה<br/>\nיְיָ צְבָאוֹת אַשְרֵי אָדָם בֹּטֵֽחַ בָּךְ<br/>\nיְיָ הוֹשִֽׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ<br/>\nלַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה<br/>\nוְשָׂשׂוֹן וִיקָר כֵּן תִּהְיֶה לָּֽנוּ<br/>\nכּוֹס יְשׁוּעוֹת אֶשָּׂא וּבְשֵׁם יְיָ אֶקְרָא</p>\n<p class=\"transliteration\">hinei el y'shu'ati evtach v'lo efchad<br/>\nki ozi v'zimrat yah adonai vay'hi li lishu'ah<br/>\nushavtem mayim b'sason mima'aynei hay'shu'ah<br/>\nla'adonai hay'shu'ah al am'cha virchatecha selah<br/>\nadonai tz'va'ot imanu misgav lanu elohei ya'akov selah<br/>\nadonai tz'va'ot ashrei adam bote'ach bach<br/>\nadonai hoshi'ah hamelech ya'aneinu v'yom kor'einu<br/>\nlay'hudim haytah orah v'simchah<br/>\nv'sason vikar kein tihyeh lanu<br/>\nkos y'shu'ot esa uv'sheim adonai ekra</p>\n<blockquote>Behold, the God who gives me triumph.<br/>\nI am confident, unafraid; for Adonai is my strength and might, and has been my deliverance.<br/>\nJoyfully shall you draw water from the fountains of triumph; deliverance is Adonai's.<br/>\nYour blessing be upon Your people.<br/>\nAdonai Tz'vaot is with us; the God of Jacob is our haven.<br/>\nAdonai Tz'vaot, happy is the one who trusts in You.<br/>\nO Adonai, grant victory!<br/>\nMay the Sovereign answer us when we call.<br/>\nThe Jews enjoyed light and gladness, happiness and honor. So may it be for us.<br/>\nI raise the cup of deliverance and invoke the name of Adonai.</blockquote>",
       "notes": "",
       "language": "hebrew"
     },
@@ -1686,7 +1687,7 @@
     {
       "title": "Awaken",
       "authors": [
-        "Marni Loffman"
+        "marni loffman"
       ],
       "sources": [
         {
@@ -2286,7 +2287,7 @@
         "slichot",
         "creation"
       ],
-      "lyrics": "<p>(I am light, I am light)(3x)</p>\n<p>I am not the things my family did<br/>\nI am not the voices in my head<br/>\nI am not the pieces of the brokenness inside<br/>\nI am light, I am light</p>\n<p>(I am light, I am light)(3x)</p>\n<p>I'm not the mistakes that I have made<br/>\nOr any of the things that caused me pain<br/>\nI am not the pieces of the dream I left behind<br/>\nI am light, I am light</p>\n<p>(I am light, I am light)(3x)</p>\n<p>I am not the color of my eyes<br/>\nI am not the skin on the outside<br/>\nI am not my age, I am not my race, My soul inside<br/>\nIs all light, all light</p>\n<p>(I am light, I am light)(3x)</p>\n<p>I am divinity defined,<br/>\nI am made in the image of God<br/>\nI am a star, a piece of it all, I am light<br/>\nI am light</p>\n",
+      "lyrics": "<p>(I am light, I am light)(3x)</p>\n<p>I am not the things my family did<br/>\nI am not the voices in my head<br/>\nI am not the pieces of the brokenness inside<br/>\nI am light, I am light</p>\n<p>(I am light, I am light)(3x)</p>\n<p>I'm not the mistakes that I have made<br/>\nOr any of the things that caused me pain<br/>\nI am not the pieces of the dream I left behind<br/>\nI am light, I am light</p>\n<p>(I am light, I am light)(3x)</p>\n<p>I am not the color of my eyes<br/>\nI am not the skin on the outside<br/>\nI am not my age, I am not my race, my soul inside<br/>\nIs all light, all light</p>\n<p>(I am light, I am light)(3x)</p>\n<p>I am divinity defined,<br/>\nI am made in the image of God<br/>\nI am a star, a piece of it all, I am light<br/>\nI am light, I am light</p>\n",
       "notes": "Replaced 'I am the God on the inside' with 'I am made in the image of God'",
       "language": "english"
     },
@@ -2492,7 +2493,7 @@
       "language": "hebrew"
     },
     {
-      "title": "Hanukah hanukah",
+      "title": "Hanuka hanuka",
       "authors": [
         "Flory Jagoda"
       ],
@@ -2504,7 +2505,7 @@
         "chanukah",
         "zipper"
       ],
-      "lyrics": "<p>(Hanuka, Hanuka, Ocho diyas di felisita)(2x)<br/>\n[niggun]</p>\n<p>(Hanuka, Hanuka, Ocho diyas di kantar)(2x)<br/>\n[niggun]</p>\n<p>(Hanuka, Hanuka, Ocho diyas di bailyar)(2x)<br/>\n[niggun]</p>\n<p>(Hanuka, Hanuka, Ocho diyas di guzar)(2x)<br/>\n[niggun]</p>\n<blockquote>\nHanuka, Hanuka<br/>\nEight days of happiness. Eight days of singing.<br/>\nEight days of dancing. Eight days of enjoying.</blockquote>",
+      "lyrics": "<p>(Hanuka, Hanuka, ocho diyas di felisita)(2x)<br/>\n[niggun]</p>\n<p>(Hanuka, Hanuka, ocho diyas di kantar)(2x)<br/>\n[niggun]</p>\n<p>(Hanuka, Hanuka, ocho diyas di bailar)(2x)<br/>\n[niggun]</p>\n<p>(Hanuka, Hanuka, ocho diyas di guzar)(2x)<br/>\n[niggun]</p>\n<blockquote>\nHanuka, Hanuka<br/>\nEight days of happiness. Eight days of singing.<br/>\nEight days of dancing. Eight days of enjoying.</blockquote>",
       "notes": "",
       "language": "ladino"
     },
@@ -2702,13 +2703,14 @@
         }
       ],
       "urls": {
-        "youtube": "https://www.youtube.com/watch?v=gwLRHGNArCM"
+        "youtube": "https://www.youtube.com/watch?v=gwLRHGNArCM",
+        "bandcamp": "https://deborahsacksmintz.bandcamp.com/track/orah-v-simhah"
       },
       "tags": [
         "purim",
         "celebration"
       ],
-      "lyrics": "<p class=\"hebrew\">לַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה<br/>\nוְשָׂשׂוֹן וִיקָר כֵּן תִּהְיֶה לָּֽנוּ</p>\n<p class=\"transliteration\">(lay'hudim haytah (orah v'simchah)(2x)<br/>\nv'sason vikar)(4x)<br/>\n[niggun]<br/>\n(kein tihyeh lanu)(2x)<br/>\norah v'simchah v'sason vikar<br/>\n[niggun]<br/>\norah v'simchah v'sason vikar</p>\n<blockquote>The Jews enjoyed light and gladness, happiness and honor. So may it be for us.</blockquote>",
+      "lyrics": "<p class=\"hebrew\">לַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה<br/>\nוְשָׂשׂוֹן וִיקָר כֵּן תִּהְיֶה לָּֽנוּ</p>\n<p class=\"transliteration\">(lay'hudim haytah (orah v'simchah)(2x)<br/>\nv'sason vikar)(2x)<br/>\n[niggun]<br/>\n(kein tihyeh lanu)(2x)<br/>\norah v'simchah v'sason vikar<br/>\n[niggun]<br/>\norah v'simchah v'sason vikar</p>\n<blockquote>The Jews enjoyed light and gladness, happiness and honor. So may it be for us.</blockquote>",
       "notes": "",
       "language": "hebrew"
     },
@@ -3030,7 +3032,7 @@
         "feminine god",
         "call and response"
       ],
-      "lyrics": "<p class=\"hebrew\">אוֹרָה הִיא</p>\n<p>(<i>orah hi</i>) (<i>orah hi</i>) (<i>orah hi</i>)</p>\n<p class=\"transliteration\">CHORUS:</p>\n<p class=\"hebrew\">תִבְנֶה בֵיתָה בְּקָרוֹב<br/>\nבִּמְהֵרַה בְּיָמֵינוּ בְּקָרוֹב אֶלַה בְּנִי בֵיתֵךְ בְּקָרוֹב</p>\n<p>tivneh veitah b'karov<br/>\n(<i>bimheirah</i>) (<i>bimheirah</i>) b'yameinu b'karov<br/>\nelah b’ni, elah b’ni b’ni veiteich b'karov</p>\n<p class=\"hebrew\">בִּינָה הִיא, גִילָה הִיא, דִמְעָה הִיא</p>\n<p>(<i>binah hi</i>) (<i>gilah hi</i>) (<i>dim'ah hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">הַדָר הִיא, וֶרֶד הִיא, זֶרֶם הִיא</p>\n<p>(<i>hadar hi</i>) (<i>vered hi</i>) (<i>zerem hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">חִידוּשׁ הִיא, טִבּוּר הִיא, יִחוּד הִיא</p>\n<p>(<i>chidush hi</i>) (<i>tibur hi</i>) (<i>yichud hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">כֶּסֶא הִיא, לֵידָה הִיא, מַעָיָן הִיא</p>\n<p>(<i>kese hi</i>) (<i>leidah hi</i>) (<i>ma'ayan hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">נְחַמָה הִיא, סְלִיחָה הִיא, עוֹצְמָה הִיא</p>\n<p>(<i>n'chamah hi</i>) (<i>s'lichah hi</i>) (<i>otzmah hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">פִּדְיוֹן הִיא, צֶדֶק הִיא, קוֹדֶשׁ הִיא</p>\n<p>(<i>pidyon hi</i>) (<i>tzedek hi</i>) (<i>kodesh hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">רַעַיָה הִיא, שׁוֹנָה הִיא, תָּמַה הִיא</p>\n<p>(<i>ra'ayah hi</i>) (<i>shonah hi</i>) (<i>tamah hi</i>)</p>\n<blockquote>She is light, she is light. May she build her house soon, soon, speedily and in our days. God, build your house soon, close to us in time and space.<br/>\nShe is wisdom, she is joy, she is tears.<br/>\nShe is splendor, she is a rose, she is a flowing stream.<br/>\nShe is renewal, she is the center, she is oneness.<br/>\nShe is the full moon, she is birth, she is the fountain-source.<br/>\nShe is comfort, she is forgiveness, she is strength.<br/>\nShe is redemption, she is righteousness, she is holiness.<br/>\nShe is a beloved companion, she is always changing, she is complete and perfect.</blockquote>",
+      "lyrics": "<p class=\"hebrew\">אוֹרָה הִיא</p>\n<p>(<i>orah hi</i>) (<i>orah hi</i>) (<i>orah hi</i>)</p>\n<p class=\"transliteration\">CHORUS:</p>\n<p class=\"hebrew\">תִבְנֶה בֵיתָה בְּקָרוֹב<br/>\nבִּמְהֵרַה בְּיָמֵינוּ בְּקָרוֹב אֶלַה בְּנִי בֵיתֵךְ בְּקָרוֹב</p>\n<p>tivneh veitah b'karov<br/>\n(<i>bimheirah</i>) (<i>bimheirah</i>) b'yameinu b'karov<br/>\nelah b'ni, elah b'ni b'ni veiteich b'karov</p>\n<p class=\"hebrew\">בִּינָה הִיא, גִילָה הִיא, דִמְעָה הִיא</p>\n<p>(<i>binah hi</i>) (<i>gilah hi</i>) (<i>dim'ah hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">הַדָר הִיא, וֶרֶד הִיא, זֶרֶם הִיא</p>\n<p>(<i>hadar hi</i>) (<i>vered hi</i>) (<i>zerem hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">חִידוּשׁ הִיא, טִבּוּר הִיא, יִחוּד הִיא</p>\n<p>(<i>chidush hi</i>) (<i>tibur hi</i>) (<i>yichud hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">כֶּסֶא הִיא, לֵידָה הִיא, מַעָיָן הִיא</p>\n<p>(<i>kese hi</i>) (<i>leidah hi</i>) (<i>ma'ayan hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">נְחַמָה הִיא, סְלִיחָה הִיא, עוֹצְמָה הִיא</p>\n<p>(<i>n'chamah hi</i>) (<i>s'lichah hi</i>) (<i>otzmah hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">פִּדְיוֹן הִיא, צֶדֶק הִיא, קוֹדֶשׁ הִיא</p>\n<p>(<i>pidyon hi</i>) (<i>tzedek hi</i>) (<i>kodesh hi</i>)</p>\n<p>CHORUS</p>\n<p class=\"hebrew\">רַעַיָה הִיא, שׁוֹנָה הִיא, תָּמַה הִיא</p>\n<p>(<i>ra'ayah hi</i>) (<i>shonah hi</i>) (<i>tamah hi</i>)</p>\n<p>CHORUS</p>\n<blockquote>She is light, she is light. May she build her house soon, soon, speedily and in our days. God, build your house soon, close to us in time and space.<br/>\nShe is wisdom, she is joy, she is tears.<br/>\nShe is splendor, she is a rose, she is a flowing stream.<br/>\nShe is renewal, she is the center, she is oneness.<br/>\nShe is the full moon, she is birth, she is the fountain-source.<br/>\nShe is comfort, she is forgiveness, she is strength.<br/>\nShe is redemption, she is righteousness, she is holiness.<br/>\nShe is a beloved companion, she is always changing, she is complete and perfect.</blockquote>",
       "notes": "",
       "language": "hebrew"
     },
@@ -3224,7 +3226,7 @@
     {
       "title": "T'filat haderech",
       "authors": [
-        "Marni Loffman"
+        "marni loffman"
       ],
       "sources": [],
       "urls": {
@@ -3763,7 +3765,7 @@
       "language": "hebrew"
     },
     {
-      "title": "Berov Chasdecha",
+      "title": "B'rov chasd'cha",
       "authors": [
         "Leah Carnow",
         "Yoni Battat"
@@ -3786,14 +3788,15 @@
         }
       ],
       "urls": {
-        "youtu": "https://youtu.be/am4AhIhQpMY"
+        "youtu": "https://youtu.be/am4AhIhQpMY",
+        "bandcamp": "https://leahandyoni.bandcamp.com/track/berov-asdekha"
       },
       "tags": [
         "tu b'av",
         "wedding",
         "accelerando"
       ],
-      "lyrics": "<p class=\"hebrew\">וַאֲנִי בְּרֹב חַסְדְּךָ אָבוֹא בֵיתֶךָ</p>\n<p class=\"transliteration\">va'ani b'rov chasd'cha avo beitecha</p>\n<blockquote>By your abundant grace, I enter your house.</blockquote>",
+      "lyrics": "<p class=\"hebrew\">וַאֲנִי בְּרֹב חַסְדְּךָ אָבוֹא בֵיתֶךָ</p>\n<p class=\"transliteration\">va'ani b'rov chasd'cha avo veitecha</p>\n<blockquote>By your abundant grace, I enter your house.</blockquote>",
       "notes": "",
       "language": "hebrew"
     },
@@ -4206,7 +4209,7 @@
     {
       "title": "Evtach",
       "authors": [
-        "Marni Loffman"
+        "marni loffman"
       ],
       "sources": [
         {
@@ -4256,7 +4259,7 @@
       "tags": [
         "havdalah"
       ],
-      "lyrics": "<p class=\"hebrew\">הִנֵּה אֵל יְשׁוּעָתִי אֶבְטַח וְלֹא אֶפְחָד<br/>\nכִּי עָזִּי וְזִמְרָת יָהּ יְיָ וַיְהִי לִי לִישׁוּעָה<br/>\nוּשְׁאַבְתֶּם מַֽיִם בְּשָׂשׂוֹן  מִמַּעַיְנֵי הַיְשׁוּעָה<br/>\nלַייָ הַיְשׁוּעָה עַל עַמְּךָ בִרְכָתֶֽךָ סֶּֽלָה<br/>\nיְיָ צְבָאוֹת עִמָּֽנוּ מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב, סֶֽלָה<br/>\nיְיָ צְבָאוֹת אַשְרֵי אָדָם בֹּטֵֽחַ בָּךְ<br/>\nיְיָ הוֹשִֽׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ<br/>\nלַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה<br/>\nוְשָׂשׂוֹן וִיקָר כֵּן תִּהְיֶה לָּֽנוּ<br/>\nכּוֹס יְשׁוּעוֹת אֶשָּׂא וּבְשֵׁם יְיָ אֶקְרָא</p>\n<p class=\"transliteration\">hinei el y'shu'ati evtach v'lo efchad<br/>\nki ozi v'zimrat yah adonai vay'hi li lishu'ah<br/>\nushavtem mayim b'sason mima'aynei hay'shu'ah<br/>\nla'adonai hay'shu'ah al am'cha virchatecha selah<br/>\nadonai tz'va'ot imanu misgav lanu elohei ya'akov selah<br/>\nadonai tz'va'ot ashrei adam bote'ach bach<br/>\nadonai hoshi'ah hamelech ya'aneinu v'yom kor'einu<br/>\nlay'hudim haytah orah v'simchah v'sason vikar<br/>\n(kein tihyeh lanu)(2x)<br/>\nkos y'shu'ot esa uv'shem adonai ekra<br/>\n[niggun]</p>\n<blockquote>Behold, the God who gives me triumph.<br/>\nI am confident, unafraid; for Adonai is my strength and might, and has been my deliverance.<br/>\nJoyfully shall you draw water from the fountains of triumph; deliverance is Adonai's.<br/>\nYour blessing be upon Your people.<br/>\nAdonai Tz'vaot is with us; the God of Jacob is our haven.<br/>\nAdonai Tz'vaot, happy is the one who trusts in You.<br/>\nO Adonai, grant victory!<br/>\nMay the Sovereign answer us when we call.<br/>\nThe Jews enjoyed light and gladness, happiness and honor. So may it be for us.<br/>\nI raise the cup of deliverance and invoke the name of Adonai.</blockquote>",
+      "lyrics": "<p class=\"hebrew\">הִנֵּה אֵל יְשׁוּעָתִי אֶבְטַח וְלֹא אֶפְחָד<br/>\nכִּי עָזִּי וְזִמְרָת יָהּ יְיָ וַיְהִי לִי לִישׁוּעָה<br/>\nוּשְׁאַבְתֶּם מַֽיִם בְּשָׂשׂוֹן  מִמַּעַיְנֵי הַיְשׁוּעָה<br/>\nלַייָ הַיְשׁוּעָה עַל עַמְּךָ בִרְכָתֶֽךָ סֶּֽלָה<br/>\nיְיָ צְבָאוֹת עִמָּֽנוּ מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב, סֶֽלָה<br/>\nיְיָ צְבָאוֹת אַשְרֵי אָדָם בֹּטֵֽחַ בָּךְ<br/>\nיְיָ הוֹשִֽׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ<br/>\nלַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה<br/>\nוְשָׂשׂוֹן וִיקָר כֵּן תִּהְיֶה לָּֽנוּ<br/>\nכּוֹס יְשׁוּעוֹת אֶשָּׂא וּבְשֵׁם יְיָ אֶקְרָא</p>\n<p class=\"transliteration\">hinei el y'shu'ati evtach v'lo efchad<br/>\nki ozi v'zimrat yah adonai vay'hi li lishu'ah<br/>\nushavtem mayim b'sason mima'aynei hay'shu'ah<br/>\nla'adonai hay'shu'ah al am'cha virchatecha selah<br/>\nadonai tz'va'ot imanu misgav lanu elohei ya'akov selah<br/>\nadonai tz'va'ot ashrei adam bote'ach bach<br/>\nadonai hoshi'ah hamelech ya'aneinu v'yom kor'einu<br/>\nlay'hudim haytah orah v'simchah v'sason vikar<br/>\n(kein tihyeh lanu)(2x)<br/>\nkos y'shu'ot esa uv'sheim adonai ekra<br/>\n[niggun]</p>\n<blockquote>Behold, the God who gives me triumph.<br/>\nI am confident, unafraid; for Adonai is my strength and might, and has been my deliverance.<br/>\nJoyfully shall you draw water from the fountains of triumph; deliverance is Adonai's.<br/>\nYour blessing be upon Your people.<br/>\nAdonai Tz'vaot is with us; the God of Jacob is our haven.<br/>\nAdonai Tz'vaot, happy is the one who trusts in You.<br/>\nO Adonai, grant victory!<br/>\nMay the Sovereign answer us when we call.<br/>\nThe Jews enjoyed light and gladness, happiness and honor. So may it be for us.<br/>\nI raise the cup of deliverance and invoke the name of Adonai.</blockquote>",
       "notes": "",
       "language": "hebrew"
     },
